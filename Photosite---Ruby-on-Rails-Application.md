@@ -1,11 +1,11 @@
-This project is the implementation of MVC Architectural Pattern. Photosite is a Web Application where users can share their photos and can comment on them
-Data is retrieved using SQLite and it is preloaded.
-Application is deployed on to Amazon EC2 Instance.
-Application is developed using Ruby on Rails, HTML5 and SQLite database.
+This project is the implementation of MVC Architectural Pattern. Photosite is a Web Application where users can share their photos and can comment on them.
+
 
 ### Introduction:
 
-PhotoSite is a photo Sharing web application used to give information about the user like First name, Last name and provides the picture and comments for each user. This project uses the modules for migrating the database using SQLite and Controllers for Web Application in Ruby on Rails. The application is about having photos of different users with the comments and responses for each photo. 
+Application is developed using Ruby on Rails, HTML5 and SQLite database.Application has information about the users like First name, Last name and provides the picture and comments for each user. This project uses the modules for migrating the database using SQLite and Controllers for Web Application in Ruby on Rails. The application is about having photos of different users with the comments and responses for each photo. 
+Data is retrieved using SQLite and it is preloaded.
+Application is deployed on to Amazon EC2 Instance.
 
 ### Implementation:
 Implemented 3 main models and linked them with database tables.
