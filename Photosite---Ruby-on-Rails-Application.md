@@ -44,4 +44,5 @@ http://35.154.246.160:3000/photo/index/6
 ### GitHub code URL:
 https://github.com/MamidiVeena/PhotoSite
 
+The below given google drive link consists of screenshots of AWS, docker, github and EC2 instance creation and execution. It also consists of the working URL screenshots.
 [Project Screenshots( AWS and Docker)](https://drive.google.com/drive/folders/1YnKs16M0sPCCzd5baAX0Nwep2IXKuz-v?usp=sharing)
