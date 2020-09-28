@@ -29,6 +29,22 @@ The above URL displays all the users from the photosite database in a table form
 /photos/index/id
 This URL is referenced in first name of the user in /users/index page. On clicking the link, the user id of the user is retrieved and mapping is done accordingly to the photos and comments tables to display all the photos belonging to that user. Also, the creation date of the photo and who all commented on it and when, finally text of the comment are displayed. We have a link on name of the user who commented on a photo, by clicking that again routes to that user’s photos page.
 
+### Special ISSUE 1: What happens when an instance stops running?
+
+We can create image of the instance, which is similar to a snapshot, it saves the current instance as is. It is stored under AMI section of the AWS service section.
+COST:
+There is no cost to make an AMI itself, but if you're making it from a running instance you will pay the fees for running a micro instance (which is about $0.02/hr, depending on availability region - see the pricing details) and also fees for using the EBS root for however long you use it. When storing the AMI, you only pay for the S3 storage taken from the snapshot. The root FS must be an EBS volume (for all micro instances), but this is stored as an EBS snapshot (which are stored in S3, rather than EBS) so you pay S3 fees to store it. Note that EBS charges per allocated GB, while S3 charges per used GB; with the way they do things, a 10G EBS volume that only has 500MB on it will only take up approx. 500MB of S3 storage.
+
+
+### Special ISSUE 2: what happens when you reboot an instance and what can you do?
+
+Everytime when an instance is restarted or rebooted in AWS, it's public IPV4 address changes. And the public IPV4 address URL which we used to accesss before, no longer works. To face this issue, we can use Elastic IP offered by AWS. We can create an elastic IP for any instance and it helps us from this problem.
+
+COST: Elastic IPs are totally free, as long as they are being used by an instance. However, Amazon will charge you $0.01/hr for each EIP that you reserve and do not use. You will be charged if you ever remap an EIP more than 100 times in a month.
+
+
+
+
 ### RUBY VERSION: 2.7.1
 
 ### Working URL s:
