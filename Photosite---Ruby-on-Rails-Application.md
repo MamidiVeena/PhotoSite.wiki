@@ -43,7 +43,7 @@ Everytime when an instance is restarted or rebooted in AWS, it's public IPV4 add
 COST: Elastic IPs are totally free, as long as they are being used by an instance. However, Amazon will charge you $0.01/hr for each EIP that you reserve and do not use. You will be charged if you ever remap an EIP more than 100 times in a month.
 
 
-
+Youtube URL (Working Video): https://youtu.be/u6qjA9-yPcc
 
 ### RUBY VERSION: 2.7.1
 
