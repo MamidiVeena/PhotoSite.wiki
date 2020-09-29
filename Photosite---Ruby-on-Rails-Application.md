@@ -42,7 +42,7 @@ Everytime when an instance is restarted or rebooted in AWS, it's public IPV4 add
 
 COST: Elastic IPs are totally free, as long as they are being used by an instance. However, Amazon will charge you $0.01/hr for each EIP that you reserve and do not use. You will be charged if you ever remap an EIP more than 100 times in a month.
 
-###Docker implementation:
+### Docker implementation:
 
 -> First create a docker hub account and a repository
 -> Define Dockerfile and docker-compose.yml in the Rails project.
@@ -54,7 +54,7 @@ COST: Elastic IPs are totally free, as long as they are being used by an instanc
 	docker tag _imageID_ name/rep:latest  (name/rep from docker hub)
 	docker push name/rep
 
-###AWS implementation:
+### AWS implementation:
 
 -> Launch AWS EC2 instance
 -> Preserve the private key .pem file
@@ -65,7 +65,7 @@ COST: Elastic IPs are totally free, as long as they are being used by an instanc
 -> docker run -d -p 3000:3000 name/rep:latest
 -> docker pull name/rep
 
-###Youtube URL (Working Video): 
+### Youtube URL (Working Video): 
 https://youtu.be/u6qjA9-yPcc
 
 ### RUBY VERSION: 2.7.1
