@@ -65,6 +65,10 @@ COST: Elastic IPs are totally free, as long as they are being used by an instanc
 -> docker run -d -p 3000:3000 name/rep:latest
 -> docker pull name/rep
 
+
+Post logging into the server, use this command:
+rails server -b http://(public IPV4 address) -p 3000
+
 ### Youtube URL (Working Video): 
 https://youtu.be/u6qjA9-yPcc
 
